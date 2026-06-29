@@ -41,6 +41,8 @@ Prefer the live workspace model:
 - **Access:** MCP memory tools (create_entities, create_relations, add_observations, search_nodes)
 - **Use for:** Semantic search across all stored memories, relationship mapping
 - **Cross-session persistence with queryable graph structure**
+- **Upgrade path:** If `gbrain` MCP is available, prefer it over the basic memory server.
+  GBrain provides hybrid vector+keyword search, citation-grounded retrieval, and relationship graphs — use `mcp__gbrain__query`, `mcp__gbrain__search`, `mcp__gbrain__ingest` instead. See the `gbrain-context` skill for the pull/push workflow.
 
 ### Layer 4: Knowledge base repo / durable document store
 - **Use for:** curated durable notes, session exports, synthesized research, operator memory, long-form docs
@@ -127,7 +129,14 @@ Write to ~/.claude/projects/*/memory/ for cross-session recall
 Put active execution truth in GitHub + Linear
 Put durable synthesized context in the knowledge base repo
 
-# Semantic layer: MCP knowledge graph
+# Semantic layer: GBrain (preferred) or MCP knowledge graph (fallback)
+# With gbrain MCP available:
+Use mcp__gbrain__query for hybrid vector+keyword search
+Use mcp__gbrain__ingest to store durable knowledge with citations
+Use mcp__gbrain__get_page to fetch full context for a known slug
+See the gbrain-context skill for the pre/post-task pull/push workflow
+
+# Without gbrain (fallback to basic memory server):
 Use mcp__memory__create_entities for permanent structured data
 Use mcp__memory__create_relations for relationship mapping
 Use mcp__memory__add_observations for new facts about known entities

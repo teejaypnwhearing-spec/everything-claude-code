@@ -170,6 +170,11 @@
         "OPENAI_API_KEY": "YOUR_OPENAI_API_KEY_HERE"
       },
       "description": "AI agent regression testing — snapshot behavior, detect regressions in tool calls and output quality. 8 tools: create_test, run_snapshot, run_check, list_tests, validate_skill, generate_skill_tests, run_skill_test, generate_visual_report. API key optional — deterministic checks (tool diff, output hash) work without it. Install: pip install \"evalview>=0.5,<1\""
+    },
+    "gbrain": {
+      "command": "gbrain",
+      "args": ["serve"],
+      "description": "GBrain personal knowledge brain — hybrid vector+keyword search, citation-grounded retrieval, relationship graphs, and brain ops. Exposes query, search, get_page, ingest, list_pages, traverse_graph ops. Pairs with the knowledge-ops and gbrain-context skills for richer agent output. Install: bun install -g github:garrytan/gbrain && gbrain init"
     }
   },
   "_comments": {
