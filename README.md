@@ -40,6 +40,28 @@ Works across **Claude Code**, **Codex**, **Cursor**, **OpenCode**, **Gemini**, a
 
 ---
 
+## Table of Contents
+
+- [Quick Start / Installation](#quick-start)
+  - [Step 1: Install the Plugin](#step-1-install-the-plugin)
+  - [Step 2: Install Rules (Required)](#step-2-install-rules-required)
+  - [Step 3: Start Using](#step-3-start-using)
+- [The Guides](#the-guides)
+- [What's New](#whats-new)
+- [Cross-Platform Support](#cross-platform-support)
+- [What's Inside](#whats-inside)
+- [Ecosystem Tools](#ecosystem-tools)
+- [Requirements](#requirements)
+- [Installation (detailed)](#installation)
+- [Key Concepts](#key-concepts)
+- [Which Agent Should I Use?](#which-agent-should-i-use)
+- [FAQ](#faq)
+- [Running Tests](#running-tests)
+- [Contributing](#contributing)
+- [Cursor IDE Support](#cursor-ide-support)
+
+---
+
 ## The Guides
 
 This repo is the raw code only. The guides explain everything.
